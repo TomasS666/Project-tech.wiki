@@ -10,9 +10,6 @@ Je meld je aan met een gratis account. Om dit tot stand te laten komen moeten ge
 
 Daarna wordt de gebruiker door een zero state heen genomen om de eerste stappen te zetten in het aanvullen van data om een match tot stand te kunnen brengen. Hij of zij kan een top 20 favoriete metal artiesten / bands toevoegen aan het profiel.
 
-Progressive enhancement zit ook in de CSS. Ik heb op school geleerd kleurvariabelen te gebruiken in mijn stylesheets met vanilla CSS. Dit vond ik een prachtige oplossing want ik hoefde niet langer overal kleurcodes aan te passen. Ik kwam er alleen helaas achter dit niet wordt ondersteund in Internet Explorer. Nou ben ik niet de grootste fan van IE, maar het is nog steeds een invloedrijke browser die veel wordt gebruikt in bepaalde landen en door bepaalde doelgroepen. Sinds ik nu met **Sass** werk, is dat probleem opgelost. Daarin kun je namelijk variabelen definiëren die vervolgens gecompiled worden naar vanilla CSS die wel werkt in elke browser. Het is subtiel, maar het werkt ten alle tijden, terwijl ik gemak, efficiëntie en overzichtelijkere code behoud.
-
-
 ## Verdienmodel
 De personen kunnen zich gratis aanmelden om de webapp te ontdekken, maar als je een match krijgt kun je niet gelijk andermans profiel inzien. Daarvoor moet de gebruiker een kleine investering doen om de webapp in alle facetten draaiende te houden.
 
