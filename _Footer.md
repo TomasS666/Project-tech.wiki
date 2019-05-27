@@ -1,1 +1,0 @@
-![Logo](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Logo/SVG/Artboard%202.svg)
