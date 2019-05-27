@@ -1,6 +1,6 @@
 ## Job Stories
 1. Als ik voor het eerst ben ingelogd binnen de webapp, wil ik de mogelijkheid krijgen om geholpen te worden met de eerste te ondernemen stappen.
-2. Als ik ben ingelogd in de app en alle tijd van de wereld heb, wil ik layed-back een persoonlijke top 20 van artiesten toe kunnen voegen aan mijn profiel, zodat ik gematcht kan worden met gebruikers die overlap hebben in mijn interesse voor die artiesten. 
+2. **Als ik ben ingelogd in de app en alle tijd van de wereld heb, wil ik layed-back een persoonlijke top 20 van artiesten toe kunnen voegen aan mijn profiel, zodat ik gematcht kan worden met gebruikers die overlap hebben in mijn interesse voor die artiesten.**
 3. Als ik ben ingelogd wil ik een profielfoto kunnen uploaden zodat mijn profiel persoonlijker wordt en anderen een gezicht hebben bij mij als persoon.
 4. Als ik een match ben met iemand, wil ik dat gelijk kunnen zien zodra ik mijn de webapp open, zodat ik zsm kan reageren op de match. 
 5. Als ik een match ben met iemand, wil ik de mogelijkheid hebben om met die persoon in contact te komen.
