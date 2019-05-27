@@ -1,0 +1,7 @@
+![splash screen](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Screens/Loading%20-Splash%20screen.png)
+![login ](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Screens/Sign-up%20%E2%80%93%201.png)
+![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Screens/Sign-up%20%E2%80%93%202.png)
+![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Screens/Profiel.png)
+![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Screens/Top%2020%20%E2%80%93%201.png)
+![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Screens/MATCHES%20%E2%80%93%201.png)
+![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/Screens/MATCHES.png)
