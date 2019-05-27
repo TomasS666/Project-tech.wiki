@@ -10,9 +10,6 @@ Je meld je aan met een gratis account. Om dit tot stand te laten komen moeten ge
 
 Daarna wordt de gebruiker door een zero state heen genomen om de eerste stappen te zetten in het aanvullen van data om een match tot stand te kunnen brengen. Hij of zij kan een top 20 favoriete metal artiesten / bands toevoegen aan het profiel.
 
-## Progressive Enhancement 
-Het zoeken van artiesten kan progressive enhanced worden door een autocomplete veld te maken die data via een API binnenkrijgt. Ik heb eerst een third-party API geprobeerd om metadata van artiesten op te halen. Maar door school werd aangeraden ons eerst goed op een werkende front-end te richten. Het is daarom goed om te weten hoe het ongeveer werkt, maar ik zal mijn artiesten data eerst zelf voorzien.
-
 Progressive enhancement zit ook in de CSS. Ik heb op school geleerd kleurvariabelen te gebruiken in mijn stylesheets met vanilla CSS. Dit vond ik een prachtige oplossing want ik hoefde niet langer overal kleurcodes aan te passen. Ik kwam er alleen helaas achter dit niet wordt ondersteund in Internet Explorer. Nou ben ik niet de grootste fan van IE, maar het is nog steeds een invloedrijke browser die veel wordt gebruikt in bepaalde landen en door bepaalde doelgroepen. Sinds ik nu met **Sass** werk, is dat probleem opgelost. Daarin kun je namelijk variabelen definiëren die vervolgens gecompiled worden naar vanilla CSS die wel werkt in elke browser. Het is subtiel, maar het werkt ten alle tijden, terwijl ik gemak, efficiëntie en overzichtelijkere code behoud.
 
 
