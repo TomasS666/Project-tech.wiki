@@ -29,6 +29,14 @@ Ik heb een Windows, die geen Bash heeft van origine. Daarom heb ik Ubuntu geïns
 
 Ik heb de terminal gecustomized om het persoonlijker te maken en om een aantal aliases te maken zodat ik bepaalde commando's sneller kan aanroepen door een korter commando in te typen.
 
+#### Customization for fun
+Met een image-to-ascii generator (https://www.text-image.com/convert/ascii.html) heb ik van een afbeelding van Neo en Morpheus van de Matrix om laten zetten naar ASCII. Toen heb ik in mijn .bashrc aangegeven dat ik die ASCII elke keer wil printen bij het opstarten van mijn terminal. Super vet! Zie hieronder het resultaat.
+
+![Custom terminal](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/Ubuntu_Bash_shell_customization.png)
+
+
+#### Functional Customization
+
 ---
 ### ES5 of ES6?
 Ik heb gekozen om mij te richten op de syntax van ES6 omdat je daar gebruik kunt maken van 'let' & 'const'. Dat zijn variable types die block-scoped zijn. Dat houdt in deze variabelen alleen maar binnen de block-scope leven en daarbuiten niet kunnen worden aangeroepen. Om een klein voorbeeld te geven: 
