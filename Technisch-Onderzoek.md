@@ -52,7 +52,7 @@ Verder vind ik het gebruik van arrow functions erg prettig in bepaalde gevallen.
 
 ---
 #### Babel
-Ik was niet op de hoogte dat Express geen ES6 slikt. Daarom heb ik **Babel** geïnstalleerd die mijn server-side ES6 omzet naar ES5. 
+Omdat niet alle server enviroments ES6 slikken maak ik gebruik van **Babel**. Ik heb **Babel** geïnstalleerd die mijn server-side ES6 omzet naar ES5.
 
 ---
 ## Templating engine
@@ -66,7 +66,7 @@ Ik heb gekozen voor **EJS** als view engine. Het leek mij het prettigst werken o
 ---
 
 ### Linters
-Als JS linter heb ik gekozen voor JSHint. Ik wist niet veel af van linters. Daarom ben ik op zoek gegaan naar een vergelijking tussen twee van de meest gebruikte linters. Namelijk JSLint & JSHint. Ik heb vernomen dat JSLint erg strikt is en het weinig tot geen configuratie toelaat (Slant, n.d.). JSHint kun je daarentegen wel configureren en heeft basic ES6 support. Daarom ben ik uiteindelijk voor JSHint gegaan en dat bevalt goed.
+Als JS linter heb ik eerst gekozen voor JSHint. Ik wist niet veel af van linters. Daarom ben ik op zoek gegaan naar een vergelijking tussen twee van de meest gebruikte linters. Namelijk JSLint, JSHint en ESLint. Ik heb vernomen dat JSLint erg strikt is en het weinig tot geen configuratie toelaat. JSHint kun je daarentegen wel configureren en heeft basic ES6 support. Daarom ben ik eerst met JSHint verder gegaan. Ik begon mij er alleen steeds meer aan te ergeren.
 
 ---
 Bron: Slant. (n.d.). jslint vs jshint. Retrieved May 27, 2019, from https://www.slant.co/versus/8626/8627/%7Ejslint_vs_jshint
