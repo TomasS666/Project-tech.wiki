@@ -83,9 +83,12 @@ Ik heb gekozen voor **EJS** als view engine. Het leek mij het prettigst werken o
 ---
 
 ### Linters
-Als JS linter heb ik eerst gekozen voor JSHint. Ik wist niet veel af van linters. Daarom ben ik op zoek gegaan naar een vergelijking tussen twee van de meest gebruikte linters. Namelijk JSLint, JSHint en ESLint. Ik heb vernomen dat JSLint erg strikt is en het weinig tot geen configuratie toelaat. JSHint kun je daarentegen wel configureren en heeft basic ES6 support. Daarom ben ik eerst met JSHint verder gegaan. Ik begon mij er alleen steeds meer aan te ergeren.
+Als JS linter heb ik eerst gekozen voor JSHint. Ik wist niet veel af van linters. Daarom ben ik op zoek gegaan naar een vergelijking tussen twee van de meest gebruikte linters. Namelijk JSLint, JSHint en ESLint. Ik heb vernomen dat JSLint erg strikt is en het weinig tot geen configuratie toelaat. JSHint kun je daarentegen wel configureren en heeft basic ES6 support. Daarom ben ik eerst met JSHint verder gegaan. Ik begon mij er alleen steeds meer aan te ergeren. Blijkbaar kun je ook helemaal geen custom rules toevoegen. Voor ES6 moest 
 
 ### Github
+Ik heb vanaf de start van Project Tech gebruik gemaakt van een Ubuntu terminal die gebruik maakt van de Linux Bash shell. Ik ben hierbij gebleven totdat ik erachter kwam dat ik diezelfde terminal in implementeren in VSCode. Binnen VSCode kon ik alles weer oppakken zoals ik het gewenst was in de Ubuntu terminal, ook al mijn aliases etc.
+
+Ik heb dus alles wat GIT gerelateerd was via de CLI gedaan omdat ik daar graag bekender mee wilde raken.
 
 
 ---
