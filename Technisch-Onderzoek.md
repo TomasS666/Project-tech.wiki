@@ -36,6 +36,8 @@ Ik heb een Windows, die geen Bash heeft van origine. Daarom heb ik Ubuntu geïns
 
 Ik heb de terminal gecustomized om het persoonlijker te maken en om een aantal aliases te maken zodat ik bepaalde commando's sneller kan aanroepen door een korter commando in te typen.
 
+![bash aliases](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/nano_bashrc_alliases_.png)
+
 #### Customization for fun
 Met een image-to-ascii generator (https://www.text-image.com/convert/ascii.html) heb ik van een afbeelding van Neo en Morpheus van de Matrix om laten zetten naar ASCII. Toen heb ik in mijn .bashrc aangegeven dat ik die ASCII elke keer wil printen bij het opstarten van mijn terminal. Super vet! Zie hieronder het resultaat.
 
