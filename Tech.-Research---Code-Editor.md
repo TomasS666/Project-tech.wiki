@@ -34,5 +34,5 @@ Bron: Visual Studio Code. (2019). source code editor developed by Microsoft. Ill
 voor de rest vind ik het tot zover een top editor.
 
 ### Conclusie
-Voorlopig ga ik lekker verder met Visual Studio Code om alle mogelijkheden te verkennen en mijn thuis te maken.
+Voorlopig ga ik lekker verder met Visual Studio Code om alle mogelijkheden te verkennen en mij thuis te maken.
 Natuurlijk blijf ik wel oriënteren op andere nieuwe technische ontwikkelingen. Ik vind dat het leerzaam is om zo nu en dan een andere editor te gebruiken. Je leert nieuwe mogelijkheden ontdekken en kijkt kritischer naar de software die je gebruikt. En het is nooit verkeerd om je breder te oriënteren.
