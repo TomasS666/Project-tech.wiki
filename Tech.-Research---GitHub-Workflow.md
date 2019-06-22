@@ -37,7 +37,21 @@ Een command zoals git status gebruik ik doorgaans om gelijk inzichtelijk te make
 ![gs](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/gs-after-adding.png)
 
 #### GIT - Commit en Push
-Op het moment dat je gewijzigde, toegevoegde of verwijderde bestanden hebt toegevoegd, dan kun je gaan commiten. Dat doe je door middel van het command: ```git commit```. Daarna moet je een paar stappen doorlopen. Ik kwam erachter dat je ook een argument mee kunt geven. Namelijk ```git commit -m 'new files added'```. Dit is eigenlijk een shortcut. Je geeft gelijk een message mee voor je commit en daarna ben je klaar om te pushen.
+Op het moment dat je gewijzigde, toegevoegde of verwijderde bestanden hebt toegevoegd, dan kun je gaan commiten. Dat doe je door middel van het command: ```git commit```. Daarna moet je een paar stappen doorlopen. Ik kwam erachter dat je ook een argument mee kunt geven. Namelijk ```git commit -m 'new files added'```. Dit is eigenlijk een shortcut. Je geeft gelijk een message mee voor je commit en daarna ben je klaar om te pushen. Vervolgens heb ik nog een alias aangemaakt voor waardoor ik alleen maar ```gcm 'fixed bug'``` hoef te typen om een commit te maken. 
+
+Vervolgens is het tijd om daadwerkelijk te pushen. Dat is eigenlijk vrij simpel. Je typt ```git push``` of in mijn geval de alias ```gp``` en dan verschijnt er een een prompt die om jouw credentials vraagt. Na het correct invullen van jouw gegevens doet GIT de rest en als het goed is, is de push dan geslaagd en staan de wijzigingen nu ook remote.
+
+**1. Git commit**
+
+![gcm](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/gcm.png)
+
+**2. Git Push
+
+![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/push.png)
+
+**3. Git prompt**
+
+![git prompt](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/gp.png)
 
 #### GitHub | GIT - Branch 
 Tijdens het individuele gedeelte was ik op een goed moment nieuwsgierig naar hoe branches nou werkte. En om eerlijk te zijn was ik bang dat ik in de haast mijn eigen project zou vervuilen. Dus daarom wilde ik zelf een **dev** branch opzetten zodat ik daar eerst naar kon pushen alvorens ik die met de master kon mergen.
