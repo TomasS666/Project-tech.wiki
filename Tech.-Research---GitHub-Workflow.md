@@ -3,12 +3,26 @@ Ik heb vanaf de start van Project Tech gebruik gemaakt van een Ubuntu terminal d
 
 Ik heb dus alles wat GIT gerelateerd was via de CLI gedaan omdat ik met beide graag bekender mee wilde raken. En ik heb er oprecht heel veel van geleerd. Aan het begin lijkt de CLI best intimiderend, je terminal geeft maar weinig feedback soms waardoor het lastig meetbaar is wat er precies gebeurt of dat een actie wel of niet is geslaagd. Maar gaandeweg wordt het je vriend. 
 
-#### Github - Clone
+#### GitHub en Git
+GIT is software die gebruikt wordt voor het beheren van code binnen projecten. Je kunt technieken van GIT inzetten voor versiecontrole, om code binnen samenwerkingen te regelen en nog veel meer.
+
+GitHub is de GUI van GIT en is een extensie daarvan. Bij GitHub komt er nog een grafische laag bovenop de functionaliteit en zijn ook nog meer mogelijkheden toegevoegd. Zo kun je een Wiki bijhouden in je repository waarin je het proces kunt weergeven of andere informatie over het project kwijt kunt. Dit wordt geschreven in Markdown wat weer een markup language is. 
+
+Wat heb ik individueel veel gebruikt?
+
+#### Github | GIT - Clone
 Maak liever repo aan in GitHub GUI en clone deze dan
 
-#### GitHub - Status & Add
+#### GIT - Status & Add
 
-#### GitHub - Commit en Push
+#### GIT - Commit en Push
 
-#### GitHub - Branch 
+#### GitHub | GIT - Branch 
 Niet heel succesvol, later 
+
+
+Wat heb ik verder gebruikt bij het teamonderdeel?
+
+#### GitHub - Branches
+#### GitHub - Pull requests
+#### GitHub Projects
