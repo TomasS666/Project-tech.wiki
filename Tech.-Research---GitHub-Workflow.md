@@ -37,5 +37,15 @@ Een ```.gitignore``` is een dot file waarin je de namen van bestanden en folders
 #### Wat heb ik verder gebruikt bij het teamonderdeel?
 
 #### GitHub - Branches
+Tijdens het teamgedeelte zijn we pas echt met branches gaan werken. Het leek best goed te gaan, maar ik heb het concept van branches wel onderschat. Af en toe ging het nog mis. Dan kwam bijvoorbeeld de branch naam niet overeen met een aangemaakte branch binnen GitHub of dan zat ik of iemand anders per ongeluk nog steeds op een bepaalde branch waarop we eigenlijk niet hoorde te werken. Dat kan natuurlijk gebeuren en daar hebben we alleen maar weer van geleerd. 
+
+**We hadden de conventie branch namen als volgt te schrijven:**
+(in geval van een feature): **feature/loginValidation**
+(in geval van een fix): **fix/profileUpload
+We kwamen er al snel achter dat Git en github dashes en spaces niet erg op prijs stelt. Daarom hadden we ervoor gekozen om de namen kort te houden en waar nodig camelCase toe te passen.
+
+Wij gebruikte liever meer branches dan te weinig. Voor elke feature, ook best kleine soms, werd een branch aangemaakt. En op een goed moment leek het ons toch ook een goed idee om een **dev** branch als extra laag veiligheid. Nu was dev de default branch waarmee je moest mergen en zowel **dev** als **master** waren beiden protected. Dat houdt in dat alleen een bevoegde iemand binnen het project een merge mag toestaan nadat hij of zij een review heeft achtergelaten op een pull-request. Achteraf gezien hadden we wel vaker de dev branch met de master moeten mergen, wat uiteindelijk was **dev** een soort van absolute waarheid en liep **master** flink achter de feiten aan.
+
 #### GitHub - Pull requests
+We ij
 #### GitHub Projects
