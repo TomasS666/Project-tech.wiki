@@ -8,9 +8,14 @@ GIT is software die gebruikt wordt voor het beheren van code binnen projecten. J
 
 GitHub is de GUI van GIT en is een extensie daarvan. Bij GitHub komt er nog een grafische laag bovenop de functionaliteit en zijn ook nog meer mogelijkheden toegevoegd. Zo kun je een Wiki bijhouden in je repository waarin je het proces kunt weergeven of andere informatie over het project kwijt kunt. Dit wordt geschreven in Markdown wat weer een markup language is. 
 
-Wat heb ik individueel veel gebruikt?
+#### Wat heb ik individueel veel gebruikt?
 
 #### Github | GIT - Clone
+Bij het aanmaken van een GIT repo kun je lokaal naar een map navigeren via de CLI en vervolgens het commando git init uitvoeren. Hiermee maak je lokaal een project. Daarna kun je ervoor zorgen dat je die repo ook remote hebt staan. Ik vind het persoonlijk makkelijk om eerst een repo aan te maken via GitHub en deze daarna te clonen naar een map die lokaal staat. Als ik een repo moest clonen deed ik dat doorgaans op de volgende manier:
+
+
+
+
 Maak liever repo aan in GitHub GUI en clone deze dan
 
 #### GIT - Status & Add
@@ -20,8 +25,9 @@ Maak liever repo aan in GitHub GUI en clone deze dan
 #### GitHub | GIT - Branch 
 Niet heel succesvol, later 
 
+---
 
-Wat heb ik verder gebruikt bij het teamonderdeel?
+#### Wat heb ik verder gebruikt bij het teamonderdeel?
 
 #### GitHub - Branches
 #### GitHub - Pull requests
