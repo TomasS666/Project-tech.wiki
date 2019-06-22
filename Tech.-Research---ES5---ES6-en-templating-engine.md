@@ -32,3 +32,5 @@ Ik heb gekozen voor **EJS** als view engine. Het leek mij het prettigst werken o
 <% } %>
  ```
 ---
+
+Values worden weergeven door **<%= %>**, andere stukken JS kun je schrijven binnen <% %> zoals hierboven te zien is. Daarbuiten heb je nog veel meer opening en closing tags van EJS met bijbehorende effecten, maar van <%= %> en <% %> heb ik het meest gebruik gemaakt. Als je niet meer nodig hebt ben ik ook van mening dat je er niet meer in moet forceren. De gebruikte Javascript behoudt al genoeg complexiteit.
