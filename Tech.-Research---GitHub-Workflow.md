@@ -27,7 +27,13 @@ Een command zoals git status gebruik ik doorgaans om gelijk inzichtelijk te make
 #### GIT - Commit en Push
 
 #### GitHub | GIT - Branch 
-Niet heel succesvol, later 
+Tijdens het individuele gedeelte was ik op een goed moment nieuwsgierig naar hoe branches nou werkte. En om eerlijk te zijn was ik bang dat ik in de haast mijn eigen project zou vervuilen. Dus daarom wilde ik zelf een **dev** branch opzetten zodat ik daar eerst naar kon pushen alvorens ik die met de master kon mergen.
+
+Branches zijn erg handig, maar er zijn zoveel mogelijkheden op GIT en GitHub dat ik het af en toe best wel als veel heb ervaren. Om te kijken op welke branch je zit kun je het volgende doen:
+
+![branch](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/git%20branch.png)
+![branches](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/branches.png)
+
 
 #### .gitignore
 Een ```.gitignore``` is een dot file waarin je de namen van bestanden en folders kunt noteren waarvan je graag wilt dat GIT ze negeert bij commits en pushes. De eerste belangrijke folder die je niet wilt uploaden is bijvoorbeeld je node_modules. Daarin staan alle node packages. Die folder kan erg groot worden en het is onnodig om deze mee te pushen. Je hebt namelijk een package.json waarin alle dependencies staan voor jouw node project. Dus als iemand anders jouw code cloned, dan kan hij of zij het command ```npm install``` invoeren en dan worden alle benodigde packages automatisch ge
@@ -40,8 +46,11 @@ Een ```.gitignore``` is een dot file waarin je de namen van bestanden en folders
 Tijdens het teamgedeelte zijn we pas echt met branches gaan werken. Het leek best goed te gaan, maar ik heb het concept van branches wel onderschat. Af en toe ging het nog mis. Dan kwam bijvoorbeeld de branch naam niet overeen met een aangemaakte branch binnen GitHub of dan zat ik of iemand anders per ongeluk nog steeds op een bepaalde branch waarop we eigenlijk niet hoorde te werken. Dat kan natuurlijk gebeuren en daar hebben we alleen maar weer van geleerd. 
 
 **We hadden de conventie branch namen als volgt te schrijven:**
+
 (in geval van een feature): **feature/loginValidation**
-(in geval van een fix): **fix/profileUpload
+
+(in geval van een fix): **fix/profileUpload**
+
 We kwamen er al snel achter dat Git en github dashes en spaces niet erg op prijs stelt. Daarom hadden we ervoor gekozen om de namen kort te houden en waar nodig camelCase toe te passen.
 
 Wij gebruikte liever meer branches dan te weinig. Voor elke feature, ook best kleine soms, werd een branch aangemaakt. En op een goed moment leek het ons toch ook een goed idee om een **dev** branch als extra laag veiligheid. Nu was dev de default branch waarmee je moest mergen en zowel **dev** als **master** waren beiden protected. Dat houdt in dat alleen een bevoegde iemand binnen het project een merge mag toestaan nadat hij of zij een review heeft achtergelaten op een pull-request. Achteraf gezien hadden we wel vaker de dev branch met de master moeten mergen, wat uiteindelijk was **dev** een soort van absolute waarheid en liep **master** flink achter de feiten aan.
