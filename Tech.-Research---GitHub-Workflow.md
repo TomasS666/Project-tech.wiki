@@ -24,6 +24,18 @@ Bij het aanmaken van een GIT repo kun je lokaal naar een map navigeren via de CL
 #### GIT - Status & Add
 Een command zoals git status gebruik ik doorgaans om gelijk inzichtelijk te maken welke files er verandert zijn en welke er nog untracked zijn. Dit is erg handig om te doen, zo kun je zien wat je allemaal nog toe kunt voegen met ```git add``` aan je commit en wat je eventueel weg wilt halen of in je .gitignore wilt zetten.
 
+**1. Git status**
+
+![git status](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/gs.png)
+
+**2. Git add **
+
+![git add](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/git-addall.png)
+
+**3. Git status again**
+
+![gs](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/gs-after-adding.png)
+
 #### GIT - Commit en Push
 
 #### GitHub | GIT - Branch 
@@ -56,5 +68,7 @@ We kwamen er al snel achter dat Git en github dashes en spaces niet erg op prijs
 Wij gebruikte liever meer branches dan te weinig. Voor elke feature, ook best kleine soms, werd een branch aangemaakt. En op een goed moment leek het ons toch ook een goed idee om een **dev** branch als extra laag veiligheid. Nu was dev de default branch waarmee je moest mergen en zowel **dev** als **master** waren beiden protected. Dat houdt in dat alleen een bevoegde iemand binnen het project een merge mag toestaan nadat hij of zij een review heeft achtergelaten op een pull-request. Achteraf gezien hadden we wel vaker de dev branch met de master moeten mergen, wat uiteindelijk was **dev** een soort van absolute waarheid en liep **master** flink achter de feiten aan.
 
 #### GitHub - Pull requests
-We ij
+Je wilt voorkomen dat iedereen maar lukraak data en code kan pushen naar de master. Want als het eenmaal in de master zit, dan kun je het wel verwijderen, maar dan zal alles altijd nog in je commit history terug kunnen vinden. En het publiek kan dat dus ook zien. Daarom hebben we ingesteld dat de master protected is en dat je bij wijzigingen een pull-request moet openen. Eenmaal iemand daar een review op geeft en het goedkeurt kan er pas een merge plaatsvinden.
+
 #### GitHub Projects
+We hebben ook gebruik gemaakt van GitHub projects
