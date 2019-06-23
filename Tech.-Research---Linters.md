@@ -1,4 +1,12 @@
 ### Linters
+_"Linting is the process of running a program that will analyse code for potential errors."_
+-(“What is ‘Linting’?,” 2011)
+---
+
+Zoals hierboven al beschreven is een linting een proces waarbij een linter programma een code analyseert op mogelijk fouten. Tegenwoordig bieden linters nog veel meer dan alleen dat. Ze helpen ook bij stijlfouten. Met stijlfouten bedoel ik code die slechter leesbaar is door geen gebruik van indentation, maar verder geen effect hebben op de uitkomst van het de code. 
+
+Linters helpen jouw die ene curly bracket te vinden die net op de verkeerde plek staat waardoor je code bijvoorbeeld niet meer werkt. Wij zijn nu nog bezig met relatief kleine projecten waarin het nog vrij overzichtelijk kan zijn. Maar nu al merk ik dat je soms veel te lang bezig bent met het vinden van een rottige afsluiting (of gebrek daarvan) waardoor jouw webapp in een keer niet meer werkt. Linters kunnen jou daarmee op weg helpen.
+
 Als JS linter heb ik eerst gekozen voor JSHint. Ik wist niet veel af van linters. Daarom ben ik op zoek gegaan naar een vergelijking tussen twee van de meest gebruikte linters. Namelijk JSLint, JSHint en ESLint. 
 
 ### JSLint
@@ -14,7 +22,12 @@ Ik heb vernomen dat JSLint erg strikt is en het weinig tot geen configuratie toe
 JSHint kun je daarentegen wel configureren en heeft basic ES6 support. Daarom ben ik eerst met JSHint verder gegaan. Ik begon mij er alleen steeds meer aan te ergeren. Blijkbaar kun je ook helemaal geen custom rules toevoegen. Voor ES6 moest 
 
 #### Voordelen
+* Heeft al veel meer configuratie mogelijkheden dan JSLint.
+* Snel.
+* Op meerdere manieren te configureren.
+
 #### Nadelen
+* Geen niet gelijk aan bij het 
 
 ### ESLint
 ...
@@ -57,3 +70,5 @@ Na JSLint uit te hebben gesloten omdat ik meer flexibiliteit wil, ben ik gaan ki
 6. calebcartwright , -. (2017, February 12). Linters ESLint vs. JSHint vs. Both · Issue #38 · swellaby/generator-swell. Retrieved June 23, 2019, from https://github.com/swellaby/generator-swell/issues/38
 
 7. Netbeans. (n.d.). JSLint - NetBeans Plugin detail. Illustration. Retrieved from http://plugins.netbeans.org/plugin/40893/jslint
+
+8. What is “Linting”? (2011, December 14). Retrieved June 23, 2019, from https://stackoverflow.com/questions/8503559/what-is-linting
