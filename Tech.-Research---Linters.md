@@ -23,6 +23,8 @@ Ik heb vernomen dat JSLint erg strikt is en het weinig tot geen configuratie toe
 * Erg op basis van iemand van iemand zijn mening. Hoogst eigenzinnig. (Slant, n.d.-b)
 
 ### JSHint
+![jshint](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/Linters/jshint-dark%402x-8.png)
+
 JSHint kun je daarentegen wel configureren en heeft basic ES6 support. Daarom ben ik eerst met JSHint verder gegaan. Ik begon mij er alleen steeds meer aan te ergeren. Blijkbaar kun je ook helemaal geen custom rules toevoegen. Voor ES6 moest
 
 ![JSHint](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/Linters/atom%20jshint.png) 
@@ -57,11 +59,18 @@ ESLint is vrijwel de meeste populaire linter momenteel. De populariteit heeft ES
 * Je kunt het zelf uitbreiden.
 * Je kunt custom rules schrijven.
 * Is flexibel.
+* Geeft direct aan bij een error wat de rule naam is zodat je die kunt aanpassen als je dat wenst.
+
+![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/Linters/github%20comment%20on%20Eslint.png)
+-(calebcartwright , 2017)
 #### Nadelen
 * Je moet zelf wat moeite doen om een configuratie file te maken.
 * Blijkt langzamer te zijn, maar ik ervaar daar geen last van.
 
 #### Met welke linter wil ik nu verder? 
+![linter comparison](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/Linters/download.png)
+-(npm Trends, n.d.)
+
 JSLint viel bij mij snel af omdat ik graag van meer flexibiliteit en vrijheid wil genieten.
 Ik ben verder gaan lezen waarom mensen bepaalde linters wel en niet gebruiken. Er is niet per definitie iets wat beter is, het hangt erg af van jouw persoonlijke stijl, de software, talen en versies daarvan, hoe snel je een linter wilt gaan gebruiken. Misschien is het zelfs zo dat het een conventie of protocol is om een bepaalde linter te gebruiken. Bijvoorbeeld als je ergens gaat werken waar ze consistente code op willen leveren en waar ze standaard alleen maar met bepaalde talen en software werken. Het hangt dus van de volgende factoren af:
 
