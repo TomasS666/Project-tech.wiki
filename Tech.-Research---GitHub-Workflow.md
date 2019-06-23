@@ -28,7 +28,7 @@ Een command zoals git status gebruik ik doorgaans om gelijk inzichtelijk te make
 
 ![git status](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/gs.png)
 
-**2. Git add **
+**2. Git add**
 
 ![git add](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/git-addall.png)
 
