@@ -55,3 +55,5 @@ Na JSLint uit te hebben gesloten omdat ik meer flexibiliteit wil, ben ik gaan ki
 5. Led, S. (2018, September 25). From JSHint to ESLint. Retrieved June 20, 2019, from https://medium.com/@sheldonled/from-jshint-to-eslint-8a0a135fa2bf
 
 6. calebcartwright , -. (2017, February 12). Linters ESLint vs. JSHint vs. Both · Issue #38 · swellaby/generator-swell. Retrieved June 23, 2019, from https://github.com/swellaby/generator-swell/issues/38
+
+7. Netbeans. (n.d.). JSLint - NetBeans Plugin detail. Illustration. Retrieved from http://plugins.netbeans.org/plugin/40893/jslint
