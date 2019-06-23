@@ -67,7 +67,7 @@ ESLint is vrijwel de meeste populaire linter momenteel. De populariteit heeft ES
 * Je moet zelf wat moeite doen om een configuratie file te maken.
 * Blijkt langzamer te zijn, maar ik ervaar daar geen last van.
 
-#### Met welke linter wil ik nu verder? 
+### Met welke linter wil ik nu verder? 
 ![linter comparison](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/Linters/download.png)
 -(npm Trends, n.d.)
 
