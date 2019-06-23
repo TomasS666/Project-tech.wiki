@@ -45,7 +45,7 @@ Vervolgens is het tijd om daadwerkelijk te pushen. Dat is eigenlijk vrij simpel.
 
 ![gcm](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/gcm.png)
 
-**2. Git Push
+**2. Git Push**
 
 ![](https://github.com/TomasS666/Project-tech/blob/master/Project_tech/images/push.png)
 
